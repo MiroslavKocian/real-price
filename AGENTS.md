@@ -60,6 +60,10 @@
 
 ## File and Folder Organization
 
+- **Keep README.md current.** Update it in the same change whenever features,
+  assumptions, examples, setup, verification, or deployment instructions change.
+  Check that documented commands and example results still match the project.
+
 - **Check the layout first.** Look for an existing file or folder that serves
   the same purpose before creating another one.
 - **Use descriptive names and follow local conventions.** Choose names that
