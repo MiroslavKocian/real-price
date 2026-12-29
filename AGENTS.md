@@ -126,7 +126,9 @@
   reasoning.
 - **Surface tradeoffs.** Name what is being traded away, not just what was
   chosen.
-- **English everywhere.** Use only English in code, comments, everywhere.
+- **English by default.** Use English for code, comments, documentation,
+  and test names. When the user requests localization, use the requested
+  languages for user-facing text and the test data that verifies it.
 
 ## Comments
 
