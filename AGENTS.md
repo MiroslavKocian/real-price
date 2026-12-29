@@ -75,6 +75,22 @@
   and documentation links. Check capitalization and confirm that all tests
   still run.
 
+## Git ignore rules
+
+- Check the existing `.gitignore` before adding new rules.
+- Ignore generated files, installed dependencies, test coverage reports,
+  logs, and machine-specific settings.
+- Ignore `.env` and `.env.*`. Keep `!.env.example` after those rules so
+  Git can track a sample configuration containing only safe example values.
+- Keep source code, tests, shared configuration, `AGENTS.md`, and
+  `package-lock.json` under version control.
+- Use the narrowest pattern that covers the intended files. Avoid rules
+  that could hide source files or shared settings.
+- Verify new rules with `git check-ignore -v` on representative paths.
+  Review `git status --short` before committing.
+- If a file that should be ignored is already tracked, flag it and ask
+  before removing it from version control.
+
 ## Mindset
 
 - **Line length.** Maximum line length of 88 characters for Python source
